@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="/public/css/style.css"/>
+  <link rel="stylesheet" href="/public/css/theme-light.css" id="theme-light-css" disabled>
+  <link rel="stylesheet" href="/public/css/theme-dark.css" id="theme-dark-css" disabled>
+  <title>Cat-BOT Login</title>
+</head>
+<body>
+  <%- include('partials/header') %>
+  <main class="container">
+    <section class="card center">
+      <h1>Cat-BOT</h1>
+      <p data-i18n="login_desc">Sign in with Discord to use the dashboard.</p>
+      <a class="btn primary" href="/login" data-i18n="login_button">Login with Discord</a>
+    </section>
+  </main>
+  <%- include('partials/footer') %>
+  <script src="/public/js/theme.js"></script>
+  <script src="/public/js/lang.js"></script>
+</body>
+</html>

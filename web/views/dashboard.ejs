@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="/public/css/style.css"/>
+  <link rel="stylesheet" href="/public/css/theme-light.css" id="theme-light-css" disabled>
+  <link rel="stylesheet" href="/public/css/theme-dark.css" id="theme-dark-css" disabled>
+  <title data-i18n="title">Cat-BOT Dashboard</title>
+</head>
+<body>
+  <%- include('partials/header') %>
+  <main class="container">
+    <section class="card">
+      <h2>
+        <span data-i18n="welcome">ようこそ、</span>
+        <%= user.username %> <span data-i18n="san">さん！</span>
+      </h2>
+      <p class="muted" data-i18n="intro">
+        Use the cards below to manage your server. (UI only in v2)
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3 data-i18n="category">カテゴリ管理</h3>
+        <div class="row">
+          <button class="btn" data-i18n="clone_category">カテゴリ複製</button>
+          <button class="btn outline" data-i18n="save_template">テンプレ保存</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 data-i18n="roles">ロール管理</h3>
+        <div class="row">
+          <button class="btn" data-i18n="clone_role">ロール複製</button>
+          <button class="btn outline" data-i18n="copy_perms">権限コピー</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 data-i18n="settings">設定</h3>
+        <p class="muted" data-i18n="settings_desc">Theme & Language persist in your browser.</p>
+        <div class="row">
+          <button id="reset-preferences" class="btn danger" data-i18n="reset">リセット</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <%- include('partials/footer') %>
+  <script src="/public/js/theme.js"></script>
+  <script src="/public/js/lang.js"></script>
+  <script src="/public/js/dashboard.js"></script>
+</body>
+</html>
